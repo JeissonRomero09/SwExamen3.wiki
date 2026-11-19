@@ -2,8 +2,8 @@ Actividad1
 [Actividad1.pdf](https://github.com/user-attachments/files/35116381/Actividad1.pdf)
 
 
-Arquitectura2
-<img width="329" height="346" alt="arquitectura2" src="https://github.com/user-attachments/assets/b0cb1e83-85a3-4c0a-a528-c8a62e41634c" />
+> Arquitectura2
+> <img width="329" height="346" alt="arquitectura2" src="https://github.com/user-attachments/assets/b0cb1e83-85a3-4c0a-a528-c8a62e41634c" />
 
 
 dominio2
