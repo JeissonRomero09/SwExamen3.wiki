@@ -16,6 +16,12 @@ dominio3
 
 <img width="1442" height="842" alt="dominio3" src="https://github.com/user-attachments/assets/e69611f2-4d09-428d-8617-aa675a965d88" />
 
+sonarqube
+
+<img width="959" height="524" alt="image" src="https://github.com/user-attachments/assets/92afbd43-fc0d-4da2-9c1b-2f3693646b43" />
+
+
+
 
 Actividad3
 [Actividad3.pdf](https://github.com/user-attachments/files/35116578/Actividad3.pdf)
