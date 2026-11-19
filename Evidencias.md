@@ -8,10 +8,12 @@ Actividad1
 
 
 dominio2
+
 <img width="428" height="238" alt="dominio2" src="https://github.com/user-attachments/assets/65a7302b-3e06-447a-b1bd-62583caea65d" />
 
 
 dominio3
+
 <img width="1442" height="842" alt="dominio3" src="https://github.com/user-attachments/assets/e69611f2-4d09-428d-8617-aa675a965d88" />
 
 
