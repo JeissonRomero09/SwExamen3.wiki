@@ -27,3 +27,8 @@ Actividad3
 [Actividad3.pdf](https://github.com/user-attachments/files/35116578/Actividad3.pdf)
 
 
+video
+
+https://github.com/user-attachments/assets/e935a409-0238-40c7-a9c6-984de6299b6a
+
+
